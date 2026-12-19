@@ -20,7 +20,7 @@ unsafe = true
 
 [params]
 title="TeXify3"
-author = "Michael Neuper"
+author = "kawara"
 description = "TeXify3 - A LaTeX-style hugo theme with the gruvbox color scheme for personal blogging"
 footnote = """
 Powered by  <a class=link href=https://gohugo.io target=_blank rel=noopener>Hugo</a> | 

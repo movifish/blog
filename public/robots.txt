@@ -1,0 +1,2 @@
+User-agent: *
+Sitemap: http://localhost:60801/blog/sitemap.xml
