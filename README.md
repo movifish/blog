@@ -1,1 +1,1 @@
-# thus_kawara_blog
+# blog
