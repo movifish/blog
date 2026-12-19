@@ -1,4 +1,4 @@
-baseURL = "https://kawara.github.io/blog/"
+baseURL = "https://movifish.github.io/blog/"
 disqusShortname = ""
 enableGitInfo = true
 enableRobotsTXT = true
@@ -19,7 +19,7 @@ categories = "categories"
 unsafe = true
 
 [params]
-title="TeXify3"
+title="movifish"
 author = "kawara"
 description = "TeXify3 - A LaTeX-style hugo theme with the gruvbox color scheme for personal blogging"
 footnote = """
