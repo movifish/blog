@@ -57,7 +57,7 @@ numberedSubtitles = true
   """
 
   [params.buymeacoffee]
-  code = """
+  code = ""
   <script async data-name="BMC-Widget" 
         data-cfasync="true" 
         src="https://cdnjs.buymeacoffee.com/1.0.0/widget.prod.min.js" 
